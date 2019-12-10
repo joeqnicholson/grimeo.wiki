@@ -16,5 +16,5 @@ Grimmeo is a Vimeo clone that allows users to post and share videos, they can al
 * Logged in users can comment on videos
 * A videos total comments count is displayed
 ### 6. Search Videos (monday dec 16)
-### Logged in or not, site visitors can search for videos by keyword.
+* Logged in or not, site visitors can search for videos by keyword.
 ### 7. Production README 
